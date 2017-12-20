@@ -7,7 +7,7 @@
   - [[Creating a new Dialog|creating-a-new-dialog]]
 
 - MVVM
-  - [[ViewModels|viewModels]]
+  - [[ViewModel|viewModel]]
 
 - Converters
   - [[How to use a converter|how-to-use-a-converter]]
