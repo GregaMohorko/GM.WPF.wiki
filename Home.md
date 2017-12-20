@@ -3,6 +3,7 @@
 ### Let's get started
 
 - Controls
+  - [[Creating a new Window|creating-a-new-window]]
   - [[Creating a new UserControl|creating-a-new-usercontrol]]
   - [[Creating a new Dialog|creating-a-new-dialog]]
 
