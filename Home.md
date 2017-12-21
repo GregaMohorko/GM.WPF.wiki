@@ -12,6 +12,8 @@
 - MVVM
   - [[ViewModel|viewModel]]
 
+- [[Disposing|disposing]]
+
 - Converters
   - [[How to use a converter|how-to-use-a-converter]]
 
