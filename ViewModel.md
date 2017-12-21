@@ -1,5 +1,3 @@
-If the ViewModel is `IDisposable` and used inside the `BaseControl` or `BaseWindow`, it will automatically be disposed when the application closes.
-
 ### Creating a ViewModel
 - To create a ViewModel for MyUserControl:
   - Add a new class to the same namespace where your UserControl is located
@@ -34,3 +32,5 @@ var vm = (MyUserControlViewModel)ViewModel;
 ```
 
 - [optional] In the `MyUserControl.xaml` file, add this attribute to the opening tag: `d:DataContext="{d:DesignInstance Type=local:MyUserControlViewModel, IsDesignTimeCreatable=True}"`
+
+If the ViewModel is `IDisposable` and used inside the `BaseControl` or `BaseWindow`, it will automatically be disposed when the window closes.
