@@ -7,7 +7,7 @@
 
 - Controls
   - [[Creating a new UserControl|creating-a-new-usercontrol]]
-  - [[Creating a new Dialog|creating-a-new-dialog]]
+  - [[Dialogs|dialogs]]
 
 - MVVM
   - [[ViewModel|viewModel]]
