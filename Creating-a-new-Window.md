@@ -19,6 +19,7 @@ Your XAML file should look something like this:
         Title="MyWindow"
         Height="300"
         Width="300"
+        d:DataContext="{d:DesignInstance Type=local:MyWindowViewModel, IsDesignTimeCreatable=True}"
         >
     <!-- The content -->
 </windows:BaseWindow>
