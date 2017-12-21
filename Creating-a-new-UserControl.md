@@ -45,3 +45,5 @@ namespace MyWpfApplication
     }
 }
 ```
+
+If your control implements `IDisposable` and is placed in the `BaseWindow`, it will automatically be disposed when the window closes.
