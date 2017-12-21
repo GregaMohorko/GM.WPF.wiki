@@ -33,4 +33,4 @@ var vm = (MyUserControlViewModel)ViewModel;
 
 - [optional] In the `MyUserControl.xaml` file, add this attribute to the opening tag: `d:DataContext="{d:DesignInstance Type=local:MyUserControlViewModel, IsDesignTimeCreatable=True}"`
 
-If the ViewModel is `IDisposable` and used inside the `BaseControl` or `BaseWindow`, it will automatically be disposed when the window closes.
+If your ViewModel implements `IDisposable` and is used inside the `BaseControl` or `BaseWindow`, it will automatically be disposed when the window closes.
