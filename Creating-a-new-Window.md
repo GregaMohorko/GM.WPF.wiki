@@ -16,9 +16,6 @@ Your XAML file should look something like this:
         xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
         xmlns:windows="clr-namespace:GM.WPF.Windows;assembly=GM.WPF"
         mc:Ignorable="d"
-        Title="MyWindow"
-        Height="300"
-        Width="300"
         d:DataContext="{d:DesignInstance Type=local:MyWindowViewModel, IsDesignTimeCreatable=True}"
         >
     <!-- The content -->
