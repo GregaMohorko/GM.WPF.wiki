@@ -42,3 +42,5 @@ namespace MyWpfApplication
     }
 }
 ```
+
+If your window implements `IDisposable`, it will automatically be disposed when it closes.
