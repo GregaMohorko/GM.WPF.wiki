@@ -15,6 +15,9 @@
 - Converters
   - [[How to use a converter|how-to-use-a-converter]]
 
+- Behaviors
+  - [[How to use a behavior|how-to-use-a-behavior]]
+
 ### Controls
 
 - List of controls
