@@ -1,1 +1,1 @@
-Copyright (c) 2017 Grega Mohorko
+Copyright (c) 2018 Grega Mohorko
