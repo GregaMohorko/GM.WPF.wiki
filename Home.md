@@ -20,24 +20,43 @@
 
 ### Controls
 
-- List of controls
-  - [[GMDataGrid|gmdatagrid]]
-  - [[GMStackPanel|gmstackpanel]]
-  - [[GMWrapPanel|gmwrappanel]]
-  - [[ProgressOverlay|progressoverlay]]
-  - [[TimeControl|timecontrol]]
-  - [[TimePicker|timepicker]]
+ - [[GMDataGrid|gmdatagrid]]
+ - [[GMStackPanel|gmstackpanel]]
+ - [[GMWrapPanel|gmwrappanel]]
+ - [[ProgressOverlay|progressoverlay]]
+ - [[StartPage|startpage]]
+ - [[TimeControl|timecontrol]]
+ - [[TimePicker|timepicker]]
 
-- Dialogs
-  - [[ProgressDialog|progressdialog]]
-  - [[MessageDialog|messagedialog]]
-  - [[InputDialog|inputdialog]]
-  - [[ChooseDialog|choosedialog]]
-  - [[SelectDialog|selectdialog]]
+### Dialogs
+ - [[DialogPanel|dialogpanel]]
+ - [[ChooseDialog|choosedialog]]
+ - [[InputDialog|inputdialog]]
+ - [[MessageDialog|messagedialog]]
+ - [[ProgressDialog|progressdialog]]
+ - [[SearchDialog|searchdialog]]
+ - [[SelectDialog|selectdialog]]
+
+### Windows
+ - [[ClosingWindow|closingwindow]]
+ - [[SettingsWindow|settingswindow]]
+ - [[SplashWindow|splashwindow]]
+
+### Patterns
+ - [[GMUndoRedo|gmundoredo]]
+
+### Tools
+- [[AsyncRequestLoader|asyncrequestloader]]
+- [[ProgressUpdater|progressupdater]]
+
+### Behaviors
+- [[DataGridBehavior|datagridbehavior]]
+- [[PanelBehavior|panelbehavior]]
+- [[TextBlockBehavior|textblockbehavior]]
 
 ### Converters
-
 - [[BoolToBoolConverter|booltoboolconverter]]
+- [[BoolToScrollBarVisibilityConverter|booltoscrollbarvisibilityconverter]]
 - [[BoolToVisibilityConverter|booltovisibilityconverter]]
 - [[FunctionToStringConverter|functiontostringconverter]]
 - [[ICollectionToBoolConverter|icollectiontoboolconverter]]
@@ -47,17 +66,15 @@
 - [[ObjectToBoolConverter|objecttoboolconverter]]
 - [[ObjectToVisibilityConverter|objecttovisibilityconverter]]
 - [[StringToBoolConverter|stringtoboolconverter]]
+- [[StringToStringConverter|stringtostringconverter]]
 - [[StringToVisibilityConverter|stringtovisibilityconverter]]
 
-### Behaviors
-
-- [[DataGridBehavior|datagridbehavior]]
-- [[PanelBehavior|panelbehavior]]
-
-### Utilities
+### Utilities (static classes)
 
 - [BindingUtility](https://github.com/GregaMohorko/GM.WPF/blob/master/src/GM.WPF/GM.WPF/Utility/BindingUtility.cs)
+- [BrushUtility](https://github.com/GregaMohorko/GM.WPF/blob/master/src/GM.WPF/GM.WPF/Utility/BrushUtility.cs)
 - [DependencyObjectUtility](https://github.com/GregaMohorko/GM.WPF/blob/master/src/GM.WPF/GM.WPF/Utility/DependencyObjectUtility.cs)
+- [DependencyPropertyUtility](https://github.com/GregaMohorko/GM.WPF/blob/master/src/GM.WPF/GM.WPF/Utility/DependencyPropertyUtility.cs)
 - [FrameworkElementUtility](https://github.com/GregaMohorko/GM.WPF/blob/master/src/GM.WPF/GM.WPF/Utility/FrameworkElementUtility.cs)
 - [SizeUtility](https://github.com/GregaMohorko/GM.WPF/blob/master/src/GM.WPF/GM.WPF/Utility/SizeUtility.cs)
 - [TextBlockUtility](https://github.com/GregaMohorko/GM.WPF/blob/master/src/GM.WPF/GM.WPF/Utility/TextBlockUtility.cs)
